@@ -31,18 +31,18 @@ This repository documents my learning progress, daily coding exercises, Python c
 
 ## 📚 Python Learning Roadmap
 
-| No. | Topics | Status |
-|---|---|---|
-| 01 | Python Introduction | 🔄 Learning |
-| 02 | Variables & Data Types | ⏳ Upcoming |
-| 03 | Operators | ⏳ Upcoming |
-| 04 | Conditional Statements | ⏳ Upcoming |
-| 05 | Loops | ⏳ Upcoming |
-| 06 | Functions | ⏳ Upcoming |
-| 07 | Lists, Tuples & Sets | ⏳ Upcoming |
-| 08 | Dictionaries | ⏳ Upcoming |
-| 09 | OOP Concepts | ⏳ Upcoming |
-| 10 | Python Projects | ⏳ Upcoming |
+| No. | Topics |
+|---|---|
+| 01 | Python Introduction |
+| 02 | Variables & Data Types |
+| 03 | Operators |
+| 04 | Conditional Statements |
+| 05 | Loops |
+| 06 | Functions |
+| 07 | Lists, Tuples & Sets |
+| 08 | Dictionaries |
+| 09 | OOP Concepts |
+| 10 | Python Projects |
 
 
 ## 📈 My Commitment
