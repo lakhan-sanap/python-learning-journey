@@ -44,18 +44,6 @@ This repository documents my learning progress, daily coding exercises, Python c
 | 09 | OOP Concepts | ⏳ Upcoming |
 | 10 | Python Projects | ⏳ Upcoming |
 
-## 📂 Repository Structure
-
-```text
-my-python-learning-journey/
-│
-├── README.md
-├── Day-01/
-├── Day-02/
-├── Day-03/
-├── Day-04/
-└── Projects/
-```
 
 ## 📈 My Commitment
 
