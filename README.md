@@ -44,11 +44,17 @@ This repository documents my learning progress, daily coding exercises, Python c
 | 09 | OOP Concepts |
 | 10 | Python Projects |
 
+## 🤝 Contributing
 
-## 📈 My Commitment
+This is a personal learning repo, but suggestions, corrections, and resource recommendations are welcome. Feel free to open an issue or submit a pull request.
 
-I believe in learning by doing. Every day, I aim to learn something new, write code, solve problems, and improve my programming skills.
+---
 
+## 📬 Connect
+
+- GitHub : [@your-username](https://github.com/lakhan-sanap)
+- LinkedIn : [Your Name](https://www.linkedin.com/in/lakhan-sanap/)
+- Email : lakhansanap72@gmail.com
 ## 🌟 My Motto
 
 **"Code Every Day. Learn Every Day. Grow Every Day."**
