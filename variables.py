@@ -3,7 +3,7 @@
 # ==========================================
 
 # 1. String Variables
-student_name = "Lakhan"
+student_name = "Lakhan Sanap"
 course_name = "Python Programming"
 college_name = "Gurukul polytechnic Nandgaon"
 
