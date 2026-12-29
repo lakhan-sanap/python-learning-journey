@@ -1,7 +1,7 @@
 # if statement in Python
 
 # SYNTAX -
-#        if condition:
+#        if condition :
 #           statement
 
 
