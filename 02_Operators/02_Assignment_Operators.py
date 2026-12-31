@@ -15,7 +15,7 @@ print("Addition Assignment Operator (+=) : ", a)
 
 # Subtraction Assignment Operator (-=)
 a = 10
-a -= 5   # a = a  5
+a -= 5   # a = a - 5
 print("Subtraction Assignment Operator (-=) : ", a)
 
 

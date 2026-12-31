@@ -2,7 +2,7 @@
 
 Num = int(input("Enter a Number : "))
 
-if Num < 0 :
+if Num <= 0 :
     print("invalid Number")
 else :
     for i in range (1, 11) :
