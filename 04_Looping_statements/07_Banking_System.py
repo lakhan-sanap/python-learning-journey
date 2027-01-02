@@ -1,7 +1,4 @@
-
-
-
-
+# Program to validate username with maximum 3 attempts
 
 attempts = 1
 
